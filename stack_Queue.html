@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stack and Queue Demo</title>
+  <link rel="stylesheet" href="stack.css">
+</head>
+<body>
+    
+     <h1>Stack and Queue </h1>
+
+  <div class="container">
+    <div class="section">
+      <h2>Stack (LIFO)</h2>
+      <input type="text" id="stackInput" placeholder="Enter element">
+      <button onclick="pushStack()">Push</button>
+      <button onclick="popStack()">Pop</button>
+      <div id="stackDisplay" class="display"></div>
+    </div>
+
+    <div class="section">
+      <h2>Queue (FIFO)</h2>
+      <input type="text" id="queueInput" placeholder="Enter element">
+      <button onclick="enqueue()">Enqueue</button>
+      <button onclick="dequeue()">Dequeue</button>
+      <div id="queueDisplay" class="display"></div>
+    </div>
+  </div>
+
+   <script src="stack.js"></script>
+
+</body>
+</html>
